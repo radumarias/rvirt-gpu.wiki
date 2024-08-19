@@ -1,0 +1,5 @@
+- https://developer.nvidia.com/gpudirect
+- https://miro.com/welcomeonboard/NFZMNUJqOVU2TDV6cGFlRVpSaVdaTHQ5MGhOVHBlQTJvR3h2VUdlNlpGVWJwZk85MDl1NmRrd1FKblVKRTFaVXwzMDc0NDU3MzQ4MTM3MDIyMDU2fDI=?share_link_id=704793315398
+- https://github.com/Rust-GPU/Rust-CUDA
+- https://github.com/MWATelescope/mwa_hyperdrive
+- https://www.reddit.com/r/rust/comments/18209in/gpu_programming_in_rust/
