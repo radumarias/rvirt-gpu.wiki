@@ -1,6 +1,6 @@
 1. **vGPU**: using [wgpu](https://github.com/gfx-rs/wgpu) create an `abstraction layer` for `GPU` instructions. Then create a `driver` that virtualizes the GPU, as a `vGPU`
 2. **Local app**: decrypts the data with the key from OS's `keyring` and runs on `vGPU`
 3. **Network Communication Layer**: Using [tokio-rustls](https://crates.io/crates/tokio-rustls) send the instructions to `GPU-coordinator` over TLS
-4. **GPU-coordinator**: distribute the instructions to multiple real GPUs and sends back the results over TLS.
-5. **Server-Side GPU Execution**: using [ash](https://crates.io/crates/ash) we run the instructions on the actual GPUs. `GPU-coordinator` sends back the results over TLS.
+4. **GPU-Coordinator**: distribute the instructions to multiple real `GPU`s and sends back the results over `TLS`.
+5. **Server-Side GPU Execution**: using [ash](https://crates.io/crates/ash) we run the instructions on the actual `GPU`s. `GPU-Coordinator` sends back the results over `TLS`.
 6. **Handling Results**: On the client side, deserialize the received results and make them available to the local application through the `virtual GPU API`.
