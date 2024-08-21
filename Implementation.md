@@ -1,5 +1,6 @@
 1. **Virtual GPU API**: using [wgpu](https://github.com/gfx-rs/wgpu) create an `abstraction layer` for `GPU` instructions
 2. **vGPU (GPU driver)**: create a `GPU driver` that virtualizes the GPU, as a `vGPU`
+    - [bindgen_cuda](https://crates.io/crates/bindgen_cuda)
     - [rusticl](https://docs.mesa3d.org/rusticl.html)
     - [nova](https://gitlab.freedesktop.org/drm/nova)
 2. **Local app**: decrypts the data with the key from OS's `keyring` and runs on `vGPU`
