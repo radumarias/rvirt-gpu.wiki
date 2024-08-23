@@ -3,9 +3,8 @@
     - [bindgen_cuda](https://crates.io/crates/bindgen_cuda)
     - [rusticl](https://docs.mesa3d.org/rusticl.html)
     - [nova](https://gitlab.freedesktop.org/drm/nova)
-    - [Rust-CUDA](https://github.com/Rust-GPU/Rust-CUDA)
 2. **Local app**: decrypts the data with the key from OS's `keyring` and runs on `vGPU`
 3. **Network Communication Layer**: Using [tokio-rustls](https://crates.io/crates/tokio-rustls) send the instructions to `GPU-coordinator` over TLS
 4. **GPU-Coordinator**: distribute the instructions to multiple real `GPU`s and sends back the results over `TLS`.
-5. **Server-Side GPU Execution**: using [ash](https://crates.io/crates/ash) we run the instructions on the actual `GPU`s. `GPU-Coordinator` sends back the results over `TLS`.
+5. **Server-Side GPU Execution**: using [ash](https://crates.io/crates/ash) or [Rust-CUDA](https://github.com/Rust-GPU/Rust-CUDA) we run the instructions on the actual `GPU`s. `GPU-Coordinator` sends back the results over `TLS`.
 6. **Handling Results**: On the client side, deserialize the received results and make them available to the local application through the `Virtual GPU API`.
