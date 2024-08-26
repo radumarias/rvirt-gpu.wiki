@@ -3,6 +3,7 @@
     - [bindgen_cuda](https://crates.io/crates/bindgen_cuda)
     - [rusticl](https://docs.mesa3d.org/rusticl.html)
     - [nova](https://gitlab.freedesktop.org/drm/nova)
+    - [mps](https://docs.nvidia.com/deploy/mps/)
 2. **Local app**: decrypts the data with the key from OS's `keyring` and runs on `vGPU`
 3. **Network Communication Layer**: Using [tokio-rustls](https://crates.io/crates/tokio-rustls) send the instructions to `GPU-coordinator` over TLS
 4. **GPU-Coordinator**: distribute the instructions to multiple real `GPU`s and sends back the results over `TLS`.
