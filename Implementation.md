@@ -6,6 +6,8 @@
     - [mps](https://docs.nvidia.com/deploy/mps/)
     - [VirtIO/GL](https://www.qemu.org/docs/master/system/devices/virtio-gpu.html)
     - [NVIDIA vGPU](https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/install-gpu-operator-vgpu.html)
+    - [mesa](https://www.mesa3d.org/)
+    - [QEMU](https://www.qemu.org/)
 2. **Local app**: decrypts the data with the key from OS's `keyring` and runs on `vGPU`
 3. **Network Communication Layer**: Using [tokio-rustls](https://crates.io/crates/tokio-rustls) send the instructions to `GPU-coordinator` over TLS
 4. **GPU-Coordinator**: distribute the instructions to multiple real `GPU`s and sends back the results over `TLS`.
